@@ -1,0 +1,225 @@
+<!DOCTYPE>
+<html>
+        <head>
+            <title>Examination notes</title>
+        </head>
+<body>
+    <header>
+        <h1>Web Development</h1>
+            <h2>Chapter 1</h2>
+        </header>
+
+ <main>   
+    <ul>
+        <li>Basic HTML Syntax</li>
+        <li>Web page metadata</li>
+        <li>Headings and paragraphs</li>
+        <li>Emphasis and importance</li>
+        <li>Lists</li>
+        <li>Creating links</li>
+        <li>HTML images</li>
+        <li>HTML table basics</li>
+        <li>Strucuturing documents</li>
+             </ul>
+ <section>   
+    <h2>HTML</h2>
+            <p>(Hypertext Markup Language) markup language that tells web browsers how to structure the web pages you visit.</p>
+            <p>It lives inside text files called <strong>HTML documents.</strong></p>
+        <h3>Series consist:</h3>
+    <ul>
+        <li>Elements - use to enclose, wrap or mark up different parts of content</li>
+            <div><i>Ex: My cat is very grumpy by enclosing it</i></div>
+        <li>Tags- can make content into a hyperlink to link to another page, italicize words.
+            <div><i>Ex:<code>&lt;h1&gt;</code>My cat is very grump <code>&lt;h1&gt;</code></i>, the <code>&lt;/h1&gt;</code> is a tag </div>
+                </li>
+    </ul>
+
+    <h2>HEAD (HTML)</h2>
+            <div>	The document that is part of the html but is invisible in the web brower when the page
+                is loaded. It contains title, metadatam CSS.</div>
+        <h3>Adding a title</h3>
+            <div>used element <code>&lt;h1&gt;</code> used for top level heading to the content, page 
+	        <code>&lt;title&gt;</code> metadata and parent element and private.</div>
+        <h3>Metadata</h3>
+                <div>&lt;title&gt; and links to CSS, contains important data that describe the document in Java
+                    this is the private string fields.It contains data or information that describes, organize, identify, provide another context such as
+                    author, creation date, format, size and access rights.</div>
+            <ol>
+                <li>Example: &lt;meta="author"content="Chriss Mills"&gt;.</li>
+                <li>Example: &lt;content="The MDN Web Docs Learning Area"&gt;.</li>
+                    </ol>
+
+        <h3>Anatomy of an Element</h3>
+        <ul>
+            <li><b>Content:</b>My cat is very grumpy the whole paragraph. <i>The whole paragraph is a content</i></li>
+            <div><b>Element:</b> <code>&lt;p&gt;</code> My Cat is very grumpy<code>&lt;/p&gt;</code>.<i>The paragraph including the tags are element.</i></div>
+            <li><b>Opening tag:</b>consist of the element in <code>&lt;p&gt;</code> paragraph.</li>
+            <li><b>Closing tag:</b>at the end of the content that contains backslash or <code>&lt;/p&gt;.</code></li>            
+                    </ul>
+
+        <h3>Nesting Elements</h3>
+        
+            <div>Elements that can be placed within other elements or inside the elements.</div>
+            <ol>    
+                <li><i> Example:</i>The &lt;strong&gt; here represents bold which is inside/nested to the element.</div>
+                <li><i>Example:</i><code>&lt;p&gt;</code>My cat is very <code>&lt;strong&gt;</code> very </strong> grumpy</li>
+                <div>NOTE: it should contain <i>opening and tagging.</i></div>
+                    </ol>
+                    </ul>
+            
+        <h2>Attributes</h2>
+            <div>contain extra information about the element that is not part of its content.</div>
+            <div><i>Example:</i> The<code>&lt;class&gt;</code> attribute that provides an identifier name/tags to target elements in CSS styles.</i>
+                </div>                
+                
+            <h3>Attributes to Elements pointer</h3>
+                   <ul>
+                    <li><code>src:</code> an attribute that specified <b>URL</b>.</li>
+                        <i>Ex. src="https://frog/images.png</i>
+                    <li><code>alt:</code> text description that describe the image to people who cannot see/image not visible.</li>
+                        <div><i>Ex. alt="The Frog nightly icon"</i> not required but adds information, it is helpful to identify an image.</div>
+                    <li><code>width:</code>specifies the width or space between word.</li>
+                        <i>Example: width="300", gives each side an---allocate---distance</i>
+                    <li><code>height:</code> specifies the height of the image in pixels</li>
+                        <i>Example: height="300", gives top-border--gap</i>
+                    </ul>
+            <h3>Boolean Attributes (true or false)</h3>
+                <div>attributes written without value. If attribute is not including in HTML tag, its value is false.</div>
+                <ol>
+                <li><i>Ex: &lt;src class="this is possible" the action is valid/true.</i></li>
+                <li><i>Ex. &lt;input type="checkbox"</i> the action is not valid/false</li>
+                    </ol>
+
+            <h3>Omitting quotes around attribute values</h3>
+                    <ul>
+                    <li>omitting quotes around attribute values in some instances is possible, but it can break the markup.
+                        <br>It is still advisable to use the quote marks.</li>
+                     <li>Anchors or &lt;a&gt; that enclose text and turn them into links.
+                    <div>Ex.<code> Href</code> attribute the quotes can be omitted around it, wihtout negative consequence. </li>
+                    <div>Ex.<code> &lt;a href=https://www.frogly.org/</code>favorite frog.</li>   
+                        </ul>
+            <h3>Single or Double qoutes</h3>
+                    <div>single qoutes ('qoutes') and double qoute ("qoutes") are both valid HTML code.</div>
+                    <div>Ex. <code>&lt;a href='https://www.incredeble.com'></code> a link to incredible</div>
+                    <div>Ex. <code>&lt;a href:"https//www.great.com"></code>a link</div>
+
+
+
+
+
+
+
+
+ <style>
+    table {
+        border-top: 0.5px solid;
+        border-collapse: collapse;
+        width: 500px;
+        
+    }
+
+    th, 
+    td {
+        padding: 0.5px;
+        text-align: left;
+        width: 200px;
+        border-bottom: 1px;
+    }
+    tr {
+        border-bottom: 0.25px solid black;
+    }
+ </style>
+ <p>Table 1.1 Nesting Elements</p>   
+    <table>
+        <tr>
+            <th>Parent</th>
+            <th>Child Element</th>
+            <th>Example</th>
+            </tr>   
+         <tr>
+            <td>&lt;html&gt;</td>
+            <td>&lt;head&gt;,&lt;body&gt;</td>
+            <td>Root of an HTML docs</td>
+            </tr>
+         <tr>
+            <td>&lt;body&gt;</td>
+            <td>&lt;title&gt;,&lt;meta&gt;,&lt;link&gt;,&lt;style&gt;&lt;script&gt;</td>
+            <td>Main page structure</td>
+            </tr>
+        <tr>
+            <td>&lt;div&gt;</td>
+            <td>Almost any flow content element</td>
+            <td>Generic container</td>
+            </tr>
+        <tr>
+            <td>&lt;section&gt;</td>
+            <td>&lt;h1&gt;,&lt;h6&lt;,&lt;p&gt;,&lt;div&gt;,&gt;article&gt;</td>
+            <td>Thematic page section</td>
+            </tr>
+        <tr>
+            <td>&lt;article&gt;</td>
+            <td>&lt;header&gt;,headings, paragraphs, images,Lists</td>
+            <td>Independent content</td>
+            </tr>
+         <tr>
+            <td>&lt;ul&gt;or&lt;ol&gt;</td>
+            <td>&lt;li&gt;</td>
+            <td>Unordered or ordered list</td>
+            </tr>
+        <tr>
+            <td>&lt;li&gt;</td>
+            <td>Text, links, paragraphs nested list by bullets or numbers for &lt;ol&gt;</td>
+            <td>List item content</td>
+            </tr>
+        <tr>
+            <td>&lt;a&gt;</td>
+            <td>Text &lt;span&gt;, images, and other permitted content</td>
+            <td>Clickable link</td>
+            </tr>
+        <tr>
+            <td>&lt;p&gt;</td>
+            <td>Text and phrasing elements such as &lt;string&gt;,&lt;em&gt;,&lt;code&gt;</td>
+            <td>Paragraph formatting</td>
+            </tr>
+        <tr>
+            <td>&lt;form&gt;</td>
+            <td>&lt;label&gt;,&lt;input&gt;,&lt;select&gt;,&lt;textare&gt;,&lt;button&gt;</textarea></td>
+            <td>User input</td>
+            </tr>
+        <tr>
+            <td>&lt;table&gt;</td>
+            <td>&lt;caption&gt;,&lt;thread&gt;,&lt;tbody&gt;,&lt;tr&gt;</td>
+            <td>Tabular data</td>
+            </tr>
+        <tr>
+            <td>&lt;tr&gt;</td>
+            <td>&lt;td&gt; for bold and &lt;td&gt;for normal letter</td>
+            <td>Table row cells</td>  
+            </tr>
+        <tr>
+            <td>&lt;figure&gt;</td>
+            <td>&lt;img&gt;,&lt;figcaption&gt; description &lt;alt&gt;identifier if the image do not show</td>
+            <td>Image with a caption</td>
+            </tr>
+        <tr>
+            <td>&lt;details&gt;</td>
+            <td>&lt;summary&gt;, text, section, list</td>
+            <td>Expandable content</td>
+        </tr>  
+    </table>
+        
+	
+
+</section>
+
+
+</main>
+
+
+
+
+
+
+
+</body>
+</html>
